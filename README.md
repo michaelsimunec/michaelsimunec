@@ -15,9 +15,12 @@ Most of what I build is for clients or runs inside my own systems, so those repo
 
 | Project | What it does |
 | :-- | :-- |
-| **[ai&#8209;search&#8209;visibility&#8209;scan](https://github.com/michaelsimunec/ai-search-visibility-scan)**<br><sub>TypeScript</sub> | Asks Perplexity, ChatGPT, Gemini, Claude and Google's AI Overviews and AI Mode the questions a business's buyers would ask, and reports which sites they cite. |
+| **[agent&#8209;send&#8209;guardrails](https://github.com/michaelsimunec/agent-send-guardrails)**<br><sub>TypeScript</sub> | Lets an AI draft customer replies while plain code decides whether each one sends or is held, with a typed reason for every hold. |
+| **[hybrid&#8209;retrieval&#8209;eval](https://github.com/michaelsimunec/hybrid-retrieval-eval)**<br><sub>Python · Claude</sub> | Keyword, vector and hybrid retrieval of past replies, with an evaluation harness to compare them: replay, LLM judges and statistics. |
 | **[zora&#8209;code](https://github.com/michaelsimunec/zora-code)**<br><sub>TypeScript · Electron</sub> | A desktop app for running Claude Code across project folders, with claude.ai panes, a skills-aware composer, and a home screen and to-do cards from an assistant backend (mock included). |
 | **[video&#8209;analyzer](https://github.com/michaelsimunec/video-analyzer)**<br><sub>TypeScript · MCP</sub> | An MCP server that watches short videos and records the cuts, on-screen text, pacing, transcript and a Gemini analysis, so an agent can compare formats with data. |
+| **[ai&#8209;search&#8209;visibility&#8209;scan](https://github.com/michaelsimunec/ai-search-visibility-scan)**<br><sub>TypeScript</sub> | Asks Perplexity, ChatGPT, Gemini, Claude and Google's AI Overviews and AI Mode the questions a business's buyers would ask, and reports which sites they cite. |
+| **[automated&#8209;lead&#8209;finder](https://github.com/michaelsimunec/automated-lead-finder)**<br><sub>Python · Claude</sub> | Builds a lead list of independent local businesses for one trade in one town, with contact details taken only from each business's own site. |
 | **[viral&#8209;format&#8209;finder](https://github.com/michaelsimunec/viral-format-finder)**<br><sub>Python · Claude</sub> | Finds the posts that beat their own account's usual views in a niche, labels them with Claude, and ranks which formats show up in the winners. |
 | **[reddit&#8209;question&#8209;scout](https://github.com/michaelsimunec/reddit-question-scout)**<br><sub>Python · Claude</sub> | Finds Reddit questions worth answering in a topic, filters them for free, scores the rest with Claude, and drafts replies for a person to post. |
 
