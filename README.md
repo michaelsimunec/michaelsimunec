@@ -9,12 +9,14 @@ Most of what I build is for clients or runs inside my own systems, so those repo
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 
 ### Public projects
 
 | Project | What it does |
 | :-- | :-- |
 | **[ai&#8209;search&#8209;visibility&#8209;scan](https://github.com/michaelsimunec/ai-search-visibility-scan)**<br><sub>TypeScript</sub> | Asks Perplexity, ChatGPT, Gemini, Claude and Google's AI Overviews and AI Mode the questions a business's buyers would ask, and reports which sites they cite. |
+| **[zora&#8209;code](https://github.com/michaelsimunec/zora-code)**<br><sub>TypeScript · Electron</sub> | A desktop app for running Claude Code across project folders, with claude.ai panes, a skills-aware composer, and a home screen and to-do cards from an assistant backend (mock included). |
 | **[video&#8209;analyzer](https://github.com/michaelsimunec/video-analyzer)**<br><sub>TypeScript · MCP</sub> | An MCP server that watches short videos and records the cuts, on-screen text, pacing, transcript and a Gemini analysis, so an agent can compare formats with data. |
 | **[viral&#8209;format&#8209;finder](https://github.com/michaelsimunec/viral-format-finder)**<br><sub>Python · Claude</sub> | Finds the posts that beat their own account's usual views in a niche, labels them with Claude, and ranks which formats show up in the winners. |
 | **[reddit&#8209;question&#8209;scout](https://github.com/michaelsimunec/reddit-question-scout)**<br><sub>Python · Claude</sub> | Finds Reddit questions worth answering in a topic, filters them for free, scores the rest with Claude, and drafts replies for a person to post. |
