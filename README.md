@@ -1,12 +1,24 @@
-Hi, I'm Michael. I build AI agents, apps and automations that do real work for a business: answering leads, finding customers, running research, and keeping the people who use them in control of what goes out.
+### Hi, I'm Michael
+
+I build AI agents, apps and automations that do real work for a business: answering leads, finding customers, running research, and keeping the people who use them in control of what goes out.
 
 Most of what I build is for clients or runs inside my own systems, so those repositories are private. The ones below are public versions of tools I built and use, cleaned up so the code can be read and run.
 
-**Public projects**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white)
 
-- **[ai-search-visibility-scan](https://github.com/michaelsimunec/ai-search-visibility-scan)**: asks Perplexity, ChatGPT, Gemini, Claude and Google's AI Overviews and AI Mode the questions a business's buyers would ask, and reports which sites they cite.
-- **[video-analyzer](https://github.com/michaelsimunec/video-analyzer)**: an MCP server that watches short videos and records what happens in each one (cuts, on-screen text, pacing, transcript and a Gemini analysis), so an agent can compare formats with data instead of guesses.
-- **[viral-format-finder](https://github.com/michaelsimunec/viral-format-finder)**: finds the posts that beat their own account's usual views in a niche, labels them with Claude, and ranks which formats show up in the winners.
-- **[reddit-question-scout](https://github.com/michaelsimunec/reddit-question-scout)**: finds Reddit questions worth answering in a topic, filters them for free, scores the rest with Claude, and drafts replies for a person to post.
+### Public projects
 
-More of my work, with demos, is at [michaelsimunec.com](https://michaelsimunec.com).
+| Project | What it does |
+| :-- | :-- |
+| **[ai&#8209;search&#8209;visibility&#8209;scan](https://github.com/michaelsimunec/ai-search-visibility-scan)**<br><sub>TypeScript</sub> | Asks Perplexity, ChatGPT, Gemini, Claude and Google's AI Overviews and AI Mode the questions a business's buyers would ask, and reports which sites they cite. |
+| **[video&#8209;analyzer](https://github.com/michaelsimunec/video-analyzer)**<br><sub>TypeScript · MCP</sub> | An MCP server that watches short videos and records the cuts, on-screen text, pacing, transcript and a Gemini analysis, so an agent can compare formats with data. |
+| **[viral&#8209;format&#8209;finder](https://github.com/michaelsimunec/viral-format-finder)**<br><sub>Python · Claude</sub> | Finds the posts that beat their own account's usual views in a niche, labels them with Claude, and ranks which formats show up in the winners. |
+| **[reddit&#8209;question&#8209;scout](https://github.com/michaelsimunec/reddit-question-scout)**<br><sub>Python · Claude</sub> | Finds Reddit questions worth answering in a topic, filters them for free, scores the rest with Claude, and drafts replies for a person to post. |
+
+### More
+
+More of my work, with demos, is at **[michaelsimunec.com](https://michaelsimunec.com)**.
